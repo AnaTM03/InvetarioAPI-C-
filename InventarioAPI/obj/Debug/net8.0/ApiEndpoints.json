@@ -1,0 +1,994 @@
+[
+  {
+    "ContainingType": "InventarioAPI.Endpoints.CategoriaEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_0",
+    "RelativePath": "api/categorias/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Categorias"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.CategoriaEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_4",
+    "RelativePath": "api/categorias/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "categoria",
+        "Type": "InventarioAPI.DTOs.CategoriaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Categorias"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.CategoriaEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_2",
+    "RelativePath": "api/categorias/{Id}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Categorias"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.CategoriaEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_6",
+    "RelativePath": "api/categorias/{Id}",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "categoria",
+        "Type": "InventarioAPI.DTOs.CategoriaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Categorias"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.CategoriaEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_8",
+    "RelativePath": "api/categorias/{Id}",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Categorias"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.ClienteEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_0",
+    "RelativePath": "api/clientes/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Clientes"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.ClienteEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_4",
+    "RelativePath": "api/clientes/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cliente",
+        "Type": "InventarioAPI.DTOs.ClienteRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Clientes"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.ClienteEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_2",
+    "RelativePath": "api/clientes/{Id}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Clientes"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.ClienteEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_6",
+    "RelativePath": "api/clientes/{Id}",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "cliente",
+        "Type": "InventarioAPI.DTOs.ClienteRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Clientes"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.ClienteEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_8",
+    "RelativePath": "api/clientes/{Id}",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Clientes"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.CompraEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_0",
+    "RelativePath": "api/compras/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "compras"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.CompraEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_4",
+    "RelativePath": "api/compras/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "compra",
+        "Type": "InventarioAPI.DTOs.CompraRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "compras"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.CompraEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_2",
+    "RelativePath": "api/compras/{Id}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "compras"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.CompraEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_6",
+    "RelativePath": "api/compras/{Id}",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "compra",
+        "Type": "InventarioAPI.DTOs.CompraRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "compras"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.CompraEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_8",
+    "RelativePath": "api/compras/{Id}",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "compras"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.ProductoEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_0",
+    "RelativePath": "api/productos/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "productos"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.ProductoEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_4",
+    "RelativePath": "api/productos/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "producto",
+        "Type": "InventarioAPI.DTOs.ProductoRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "productos"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.ProductoEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_2",
+    "RelativePath": "api/productos/{Id}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "productos"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.ProductoEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_6",
+    "RelativePath": "api/productos/{Id}",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "producto",
+        "Type": "InventarioAPI.DTOs.ProductoRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "productos"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.ProductoEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_8",
+    "RelativePath": "api/productos/{Id}",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "productos"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.ProveedorEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_0",
+    "RelativePath": "api/provedores/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Proveedores"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.ProveedorEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_4",
+    "RelativePath": "api/provedores/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "proveedor",
+        "Type": "InventarioAPI.DTOs.ProveedorRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Proveedores"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.ProveedorEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_2",
+    "RelativePath": "api/provedores/{Id}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Proveedores"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.ProveedorEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_6",
+    "RelativePath": "api/provedores/{Id}",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "proveedor",
+        "Type": "InventarioAPI.DTOs.ProveedorRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Proveedores"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.ProveedorEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_8",
+    "RelativePath": "api/provedores/{Id}",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Proveedores"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.RolEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_0",
+    "RelativePath": "api/roles/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Roles"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.RolEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_4",
+    "RelativePath": "api/roles/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rol",
+        "Type": "InventarioAPI.DTOs.RolRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Roles"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.RolEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_2",
+    "RelativePath": "api/roles/{Id}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Roles"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.RolEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_6",
+    "RelativePath": "api/roles/{Id}",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "rol",
+        "Type": "InventarioAPI.DTOs.RolRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Roles"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.RolEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_8",
+    "RelativePath": "api/roles/{Id}",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Roles"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.UsuarioEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_0",
+    "RelativePath": "api/usuarios/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Usuarios"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.UsuarioEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_4",
+    "RelativePath": "api/usuarios/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "usuario",
+        "Type": "InventarioAPI.DTOs.UsuarioRecuest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Usuarios"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.UsuarioEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_2",
+    "RelativePath": "api/usuarios/{Id}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Usuarios"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.UsuarioEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_6",
+    "RelativePath": "api/usuarios/{Id}",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "usuario",
+        "Type": "InventarioAPI.DTOs.UsuarioRecuest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Usuarios"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.UsuarioEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_8",
+    "RelativePath": "api/usuarios/{Id}",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Usuarios"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.VentaEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_0",
+    "RelativePath": "api/ventas/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Ventas"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.VentaEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_4",
+    "RelativePath": "api/ventas/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "venta",
+        "Type": "InventarioAPI.DTOs.VentaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Ventas"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.VentaEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_2",
+    "RelativePath": "api/ventas/{Id}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Ventas"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.VentaEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_6",
+    "RelativePath": "api/ventas/{Id}",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "venta",
+        "Type": "InventarioAPI.DTOs.VentaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Ventas"
+    ]
+  },
+  {
+    "ContainingType": "InventarioAPI.Endpoints.VentaEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CAdd\u003Eb__0_8",
+    "RelativePath": "api/ventas/{Id}",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Ventas"
+    ]
+  }
+]

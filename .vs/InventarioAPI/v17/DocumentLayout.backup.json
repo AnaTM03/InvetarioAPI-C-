@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|c:\\users\\ana moran\\documents\\inventarioapi\\inventarioapi\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|solutionrelative:inventarioapi\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|c:\\users\\ana moran\\documents\\inventarioapi\\inventarioapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|solutionrelative:inventarioapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|c:\\users\\ana moran\\documents\\inventarioapi\\inventarioapi\\endpoints\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|solutionrelative:inventarioapi\\endpoints\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|c:\\users\\ana moran\\documents\\inventarioapi\\inventarioapi\\endpoints\\compraendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|solutionrelative:inventarioapi\\endpoints\\compraendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|c:\\users\\ana moran\\documents\\inventarioapi\\inventarioapi\\endpoints\\ventaendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|solutionrelative:inventarioapi\\endpoints\\ventaendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|c:\\users\\ana moran\\documents\\inventarioapi\\inventarioapi\\endpoints\\productoendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|solutionrelative:inventarioapi\\endpoints\\productoendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|c:\\users\\ana moran\\documents\\inventarioapi\\inventarioapi\\services\\ventas\\iventaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|solutionrelative:inventarioapi\\services\\ventas\\iventaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|c:\\users\\ana moran\\documents\\inventarioapi\\inventarioapi\\services\\compras\\icompraservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|solutionrelative:inventarioapi\\services\\compras\\icompraservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|c:\\users\\ana moran\\documents\\inventarioapi\\inventarioapi\\services\\compras\\compraservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|solutionrelative:inventarioapi\\services\\compras\\compraservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|c:\\users\\ana moran\\documents\\inventarioapi\\inventarioapi\\services\\categorias\\icategoriaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|solutionrelative:inventarioapi\\services\\categorias\\icategoriaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|c:\\users\\ana moran\\documents\\inventarioapi\\inventarioapi\\models\\compra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|solutionrelative:inventarioapi\\models\\compra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|c:\\users\\ana moran\\documents\\inventarioapi\\inventarioapi\\services\\ventas\\ventaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|solutionrelative:inventarioapi\\services\\ventas\\ventaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|c:\\users\\ana moran\\documents\\inventarioapi\\inventarioapi\\services\\categorias\\categoriaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5490F92-06A4-437F-B67D-263EC5F62998}|InventarioAPI\\InventarioAPI.csproj|solutionrelative:inventarioapi\\services\\categorias\\categoriaservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CompraEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Endpoints\\CompraEndpoints.cs",
+              "RelativeDocumentMoniker": "InventarioAPI\\Endpoints\\CompraEndpoints.cs",
+              "ToolTip": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Endpoints\\CompraEndpoints.cs",
+              "RelativeToolTip": "InventarioAPI\\Endpoints\\CompraEndpoints.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAYwE0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T01:06:53.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductoEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Endpoints\\ProductoEndpoints.cs",
+              "RelativeDocumentMoniker": "InventarioAPI\\Endpoints\\ProductoEndpoints.cs",
+              "ToolTip": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Endpoints\\ProductoEndpoints.cs",
+              "RelativeToolTip": "InventarioAPI\\Endpoints\\ProductoEndpoints.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAAE8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T00:50:00.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VentaEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Endpoints\\VentaEndpoints.cs",
+              "RelativeDocumentMoniker": "InventarioAPI\\Endpoints\\VentaEndpoints.cs",
+              "ToolTip": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Endpoints\\VentaEndpoints.cs",
+              "RelativeToolTip": "InventarioAPI\\Endpoints\\VentaEndpoints.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T00:49:39.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Compra.cs",
+              "DocumentMoniker": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Models\\Compra.cs",
+              "RelativeDocumentMoniker": "InventarioAPI\\Models\\Compra.cs",
+              "ToolTip": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Models\\Compra.cs",
+              "RelativeToolTip": "InventarioAPI\\Models\\Compra.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T23:08:22.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "VentaServices.cs",
+              "DocumentMoniker": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Services\\Ventas\\VentaServices.cs",
+              "RelativeDocumentMoniker": "InventarioAPI\\Services\\Ventas\\VentaServices.cs",
+              "ToolTip": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Services\\Ventas\\VentaServices.cs",
+              "RelativeToolTip": "InventarioAPI\\Services\\Ventas\\VentaServices.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAAEcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T22:39:40.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CompraServices.cs",
+              "DocumentMoniker": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Services\\Compras\\CompraServices.cs",
+              "RelativeDocumentMoniker": "InventarioAPI\\Services\\Compras\\CompraServices.cs",
+              "ToolTip": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Services\\Compras\\CompraServices.cs",
+              "RelativeToolTip": "InventarioAPI\\Services\\Compras\\CompraServices.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAwEUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T22:56:04.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICompraServices.cs",
+              "DocumentMoniker": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Services\\Compras\\ICompraServices.cs",
+              "RelativeDocumentMoniker": "InventarioAPI\\Services\\Compras\\ICompraServices.cs",
+              "ToolTip": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Services\\Compras\\ICompraServices.cs",
+              "RelativeToolTip": "InventarioAPI\\Services\\Compras\\ICompraServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T22:55:40.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ICategoriaServices.cs",
+              "DocumentMoniker": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Services\\Categorias\\ICategoriaServices.cs",
+              "RelativeDocumentMoniker": "InventarioAPI\\Services\\Categorias\\ICategoriaServices.cs",
+              "ToolTip": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Services\\Categorias\\ICategoriaServices.cs",
+              "RelativeToolTip": "InventarioAPI\\Services\\Categorias\\ICategoriaServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T22:39:59.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoriaServices.cs",
+              "DocumentMoniker": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Services\\Categorias\\CategoriaServices.cs",
+              "RelativeDocumentMoniker": "InventarioAPI\\Services\\Categorias\\CategoriaServices.cs",
+              "ToolTip": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Services\\Categorias\\CategoriaServices.cs",
+              "RelativeToolTip": "InventarioAPI\\Services\\Categorias\\CategoriaServices.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwEEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T22:39:58.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IVentaServices.cs",
+              "DocumentMoniker": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Services\\Ventas\\IVentaServices.cs",
+              "RelativeDocumentMoniker": "InventarioAPI\\Services\\Ventas\\IVentaServices.cs",
+              "ToolTip": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Services\\Ventas\\IVentaServices.cs",
+              "RelativeToolTip": "InventarioAPI\\Services\\Ventas\\IVentaServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T22:39:19.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Program.cs",
+              "RelativeDocumentMoniker": "InventarioAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Program.cs",
+              "RelativeToolTip": "InventarioAPI\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAACMAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T06:25:58.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "InventarioAPI\\Mappings\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "InventarioAPI\\Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwB4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T05:35:54.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Endpoints\\Startup.cs",
+              "RelativeDocumentMoniker": "InventarioAPI\\Endpoints\\Startup.cs",
+              "ToolTip": "C:\\Users\\Ana Moran\\Documents\\InventarioAPI\\InventarioAPI\\Endpoints\\Startup.cs",
+              "RelativeToolTip": "InventarioAPI\\Endpoints\\Startup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T00:18:04.651Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
